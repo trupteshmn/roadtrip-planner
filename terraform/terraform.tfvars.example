@@ -1,0 +1,9 @@
+# Copy to `terraform.tfvars` (gitignored) and fill in your GCP project ID.
+project_id            = "your-gcp-project-id"
+region                = "us-central1"
+service_name          = "roadtrip-planner-agent"
+artifact_repo_name    = "roadtrip-planner"
+firestore_database_id = "roadtrip-memory"
+deploy_cloud_run      = false
+allow_unauthenticated = false
+container_image       = "us-central1-docker.pkg.dev/your-gcp-project-id/roadtrip-planner/roadtrip-planner-agent:latest"
